@@ -1,0 +1,21 @@
+{
+    "project_name": "Market Intelligence Pipeline",
+
+    "base_url": "https://books.toscrape.com/catalogue/page-{}.html",
+
+    "total_pages": 50,
+
+    "request_timeout": 15,
+
+    "retry_attempts": 3,
+
+    "delay_between_requests": 1,
+
+    "exports": [
+        "csv",
+        "excel",
+        "json"
+    ],
+
+    "logging": true
+}
