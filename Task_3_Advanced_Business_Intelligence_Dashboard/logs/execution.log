@@ -1,0 +1,93 @@
+2026-06-24 10:15:20,711 | INFO | ======================================================================
+2026-06-24 10:15:20,712 | INFO | ENTERPRISE BUSINESS INTELLIGENCE DASHBOARD STARTED
+2026-06-24 10:15:20,712 | INFO | ======================================================================
+2026-06-24 10:23:27,852 | INFO | ======================================================================
+2026-06-24 10:23:27,853 | INFO | ENTERPRISE BUSINESS INTELLIGENCE DASHBOARD STARTED
+2026-06-24 10:23:27,853 | INFO | ======================================================================
+2026-06-24 10:23:27,913 | INFO | Dataset Loaded Successfully
+2026-06-24 10:23:27,933 | INFO | Pipeline Running Successfully
+2026-06-24 10:36:54,629 | INFO | ======================================================================
+2026-06-24 10:36:54,629 | INFO | ENTERPRISE BUSINESS INTELLIGENCE DASHBOARD STARTED
+2026-06-24 10:36:54,629 | INFO | ======================================================================
+2026-06-24 10:36:54,712 | INFO | Dataset Loaded Successfully
+2026-06-24 10:36:54,761 | INFO | Data Cleaning Completed
+2026-06-24 10:36:54,781 | INFO | Data Profiling Completed
+2026-06-24 10:36:54,802 | INFO | Statistical Analysis Completed
+2026-06-24 10:36:54,811 | INFO | Business KPI Generation Completed
+2026-06-24 10:36:56,220 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-24 10:36:56,223 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-24 10:36:57,468 | INFO | Business Charts Generated
+2026-06-24 10:37:00,943 | INFO | CSV / Excel / JSON Export Completed
+2026-06-24 10:37:00,945 | INFO | Executive Report Generated
+2026-06-24 10:37:00,949 | INFO | Dashboard Displayed
+2026-06-24 10:37:00,951 | INFO | ======================================================================
+2026-06-24 10:37:00,951 | INFO | PIPELINE FINISHED SUCCESSFULLY
+2026-06-24 10:37:00,952 | INFO | ======================================================================
+2026-06-24 12:22:12,029 | INFO | ======================================================================
+2026-06-24 12:22:12,030 | INFO | ENTERPRISE BUSINESS INTELLIGENCE DASHBOARD STARTED
+2026-06-24 12:22:12,030 | INFO | ======================================================================
+2026-06-24 12:22:12,110 | INFO | Dataset Loaded Successfully
+2026-06-24 12:22:12,159 | INFO | Data Cleaning Completed
+2026-06-24 12:22:12,173 | INFO | Data Profiling Completed
+2026-06-24 12:22:12,186 | INFO | Statistical Analysis Completed
+2026-06-24 12:22:12,197 | INFO | Business KPI Generation Completed
+2026-06-24 12:22:12,861 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-24 12:22:12,862 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-24 12:22:13,670 | INFO | Business Charts Generated
+2026-06-24 12:22:16,104 | INFO | CSV / Excel / JSON Export Completed
+2026-06-24 12:22:16,105 | INFO | Executive Report Generated
+2026-06-24 12:22:16,106 | INFO | Dashboard Displayed
+2026-06-24 12:22:16,107 | INFO | ======================================================================
+2026-06-24 12:22:16,107 | INFO | PIPELINE FINISHED SUCCESSFULLY
+2026-06-24 12:22:16,107 | INFO | ======================================================================
+2026-06-25 09:32:53,974 | INFO | ======================================================================
+2026-06-25 09:32:53,975 | INFO | ENTERPRISE BUSINESS INTELLIGENCE DASHBOARD STARTED
+2026-06-25 09:32:53,975 | INFO | ======================================================================
+2026-06-25 09:32:54,039 | INFO | Dataset Loaded Successfully
+2026-06-25 09:32:54,089 | INFO | Data Cleaning Completed
+2026-06-25 09:32:54,141 | INFO | Data Profiling Completed
+2026-06-25 09:32:54,188 | INFO | Statistical Analysis Completed
+2026-06-25 09:32:54,197 | INFO | Business KPI Generation Completed
+2026-06-25 09:32:54,915 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-25 09:32:54,918 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-25 09:32:55,876 | INFO | Business Charts Generated
+2026-06-25 09:32:59,568 | INFO | CSV / Excel / JSON Export Completed
+2026-06-25 09:32:59,571 | INFO | Executive Report Generated
+2026-06-25 09:32:59,575 | INFO | Dashboard Displayed
+2026-06-25 09:32:59,578 | INFO | ======================================================================
+2026-06-25 09:32:59,579 | INFO | PIPELINE FINISHED SUCCESSFULLY
+2026-06-25 09:32:59,579 | INFO | ======================================================================
+2026-06-25 09:51:27,527 | INFO | ======================================================================
+2026-06-25 09:51:27,527 | INFO | ENTERPRISE BUSINESS INTELLIGENCE DASHBOARD STARTED
+2026-06-25 09:51:27,527 | INFO | ======================================================================
+2026-06-25 09:51:27,567 | INFO | Dataset Loaded Successfully
+2026-06-25 09:51:27,603 | INFO | Data Cleaning Completed
+2026-06-25 09:51:27,638 | INFO | Data Profiling Completed
+2026-06-25 09:51:27,673 | INFO | Statistical Analysis Completed
+2026-06-25 09:51:27,681 | INFO | Business KPI Generation Completed
+2026-06-25 09:51:28,227 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-25 09:51:28,230 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-25 09:51:28,927 | INFO | Business Charts Generated
+2026-06-25 09:51:31,892 | INFO | CSV / Excel / JSON Export Completed
+2026-06-25 09:51:31,893 | INFO | Executive Report Generated
+2026-06-25 09:51:31,894 | INFO | Dashboard Displayed
+2026-06-25 09:51:31,895 | INFO | ======================================================================
+2026-06-25 09:51:31,895 | INFO | PIPELINE FINISHED SUCCESSFULLY
+2026-06-25 09:51:31,895 | INFO | ======================================================================
+2026-06-25 10:45:36,702 | INFO | ======================================================================
+2026-06-25 10:45:36,703 | INFO | ENTERPRISE BUSINESS INTELLIGENCE DASHBOARD STARTED
+2026-06-25 10:45:36,703 | INFO | ======================================================================
+2026-06-25 10:45:36,765 | INFO | Dataset Loaded Successfully
+2026-06-25 10:45:36,904 | INFO | Data Cleaning Completed
+2026-06-25 10:45:36,952 | INFO | Data Profiling Completed
+2026-06-25 10:45:36,993 | INFO | Statistical Analysis Completed
+2026-06-25 10:45:37,002 | INFO | Business KPI Generation Completed
+2026-06-25 10:45:38,158 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-25 10:45:38,162 | INFO | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-25 10:45:39,372 | INFO | Business Charts Generated
+2026-06-25 10:45:43,405 | INFO | CSV / Excel / JSON Export Completed
+2026-06-25 10:45:43,407 | INFO | Executive Report Generated
+2026-06-25 10:45:43,409 | INFO | Dashboard Displayed
+2026-06-25 10:45:43,411 | INFO | ======================================================================
+2026-06-25 10:45:43,411 | INFO | PIPELINE FINISHED SUCCESSFULLY
+2026-06-25 10:45:43,411 | INFO | ======================================================================

@@ -1,0 +1,42 @@
+======================================================================
+ENTERPRISE BUSINESS INTELLIGENCE REPORT
+======================================================================
+
+Generated On : 2026-06-25 10:45:43.406874
+
+----------------------------------------------------------------------
+DATA PROFILE
+----------------------------------------------------------------------
+Total Rows: 9994
+Total Columns: 21
+Missing Values: 0
+Duplicate Rows: 0
+Memory Usage (MB): 8.27
+Numeric Columns: 6
+Categorical Columns: 15
+
+----------------------------------------------------------------------
+STATISTICAL SUMMARY
+----------------------------------------------------------------------
+Total Rows: 9994
+Total Columns: 21
+Missing Values: 0
+Duplicate Rows: 0
+Memory Usage (MB): 8.27
+
+----------------------------------------------------------------------
+BUSINESS KPIs
+----------------------------------------------------------------------
+Total Sales: 2297200.86
+Total Profit: 286397.02
+Average Order Value: 229.86
+Profit Margin (%): 12.47
+Total Orders: 5009
+Top Category: Technology
+Top Region: West
+Top Segment: Consumer
+Top Customer: Sean Miller
+
+======================================================================
+END OF REPORT
+======================================================================

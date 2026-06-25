@@ -1,0 +1,47 @@
+======================================================================
+ENTERPRISE BUSINESS ANALYTICS REPORT
+======================================================================
+
+DATA PROFILE
+
+Total Rows: 9994
+Total Columns: 21
+Missing Values: 0
+Duplicate Rows: 0
+Memory Usage (MB): 9.22
+Numeric Columns: 6
+Categorical Columns: 15
+
+======================================================================
+STATISTICAL SUMMARY
+======================================================================
+
+Total Sales: 2297200.86
+Total Profit: 286397.02
+Average Sales: 229.86
+Average Profit: 28.66
+Maximum Sale: 22638.48
+Maximum Profit: 8399.98
+Minimum Sale: 0.44
+Minimum Profit: -6599.98
+Total Orders: 9994
+Unique Customers: 793
+Unique Products: 1850
+
+======================================================================
+BUSINESS KPIs
+======================================================================
+
+Total Sales: 2297200.86
+Total Profit: 286397.02
+Average Order Value: 229.86
+Profit Margin (%): 12.47
+Top Region: West
+Top Category: Technology
+Top Segment: Consumer
+Top Customer: Sean Miller
+Best Shipping Mode: Standard Class
+
+======================================================================
+REPORT GENERATED SUCCESSFULLY
+======================================================================
